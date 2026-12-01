@@ -1,6 +1,6 @@
 {
   "app": "SPECTER",
-  "updated": "2026-12-01T19:01:01.682Z",
+  "updated": "2026-12-01T19:01:29.576Z",
   "events": [
     {
       "id": "msuzw5uoebry1",
@@ -3074,6 +3074,17 @@
       "rem": "30",
       "notes": "",
       "color": "#E8DCC4"
+    },
+    {
+      "id": "mx52c7mq1xdo3",
+      "title": "Therapy",
+      "date": "2026-12-02",
+      "time": "16:00",
+      "dur": 60,
+      "rec": null,
+      "rem": "15",
+      "notes": "",
+      "color": "#8E4FC4"
     }
   ],
   "todos": [
