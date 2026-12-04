@@ -1,6 +1,6 @@
 {
   "app": "SPECTER",
-  "updated": "2026-12-04T05:11:53.509Z",
+  "updated": "2026-12-04T05:14:22.586Z",
   "events": [
     {
       "id": "msuzw5uoebry1",
@@ -3085,6 +3085,16 @@
       "rem": "15",
       "notes": "",
       "color": "#8E4FC4"
+    },
+    {
+      "id": "mx8j4375tkybi",
+      "title": "Violent Night",
+      "date": "2026-12-04",
+      "time": "18:15",
+      "dur": 60,
+      "rec": null,
+      "rem": "15",
+      "notes": ""
     }
   ],
   "todos": [
