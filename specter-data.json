@@ -1,6 +1,6 @@
 {
   "app": "SPECTER",
-  "updated": "2026-12-07T14:10:26.648Z",
+  "updated": "2026-12-07T14:11:07.469Z",
   "events": [
     {
       "id": "msuzw5uoebry1",
@@ -3095,6 +3095,17 @@
       "rec": null,
       "rem": "15",
       "notes": ""
+    },
+    {
+      "id": "mxdclwnbcdqs5",
+      "title": "Ultrasound",
+      "date": "2026-12-10",
+      "time": "19:00",
+      "dur": 60,
+      "rec": null,
+      "rem": "15",
+      "notes": "La Jolla",
+      "color": "#B3001B"
     }
   ],
   "todos": [
