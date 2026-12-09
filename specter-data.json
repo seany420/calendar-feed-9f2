@@ -1,6 +1,6 @@
 {
   "app": "SPECTER",
-  "updated": "2026-12-09T04:52:37.427Z",
+  "updated": "2026-12-09T04:53:19.955Z",
   "events": [
     {
       "id": "msuzw5uoebry1",
@@ -2740,25 +2740,6 @@
       },
       "rem": "",
       "notes": "Before she gets home. She shouldn't walk in to a pile."
-    },
-    {
-      "id": "mwsumey1usouo",
-      "title": "HOME · Sean · Grocery pickup + put away",
-      "date": "2026-11-26",
-      "time": "17:00",
-      "dur": 30,
-      "rec": {
-        "freq": "weekly",
-        "days": [
-          4
-        ],
-        "until": "2027-02-27"
-      },
-      "rem": "",
-      "notes": "",
-      "excluded": [
-        "2026-11-26"
-      ]
     },
     {
       "id": "mwsumey1tlgov",
