@@ -1,6 +1,6 @@
 {
   "app": "SPECTER",
-  "updated": "2026-12-09T04:52:33.293Z",
+  "updated": "2026-12-09T04:52:37.427Z",
   "events": [
     {
       "id": "msuzw5uoebry1",
@@ -886,16 +886,6 @@
       "rec": null,
       "rem": "",
       "notes": ""
-    },
-    {
-      "id": "msuzw5uqnd6ea",
-      "title": "Dr. L",
-      "date": "2026-12-09",
-      "time": "14:30",
-      "rec": null,
-      "rem": "",
-      "notes": "",
-      "dur": 60
     },
     {
       "id": "msuzw5uqq85n1",
