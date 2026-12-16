@@ -1,6 +1,6 @@
 {
   "app": "SPECTER",
-  "updated": "2026-12-16T15:08:39.229Z",
+  "updated": "2026-12-16T23:52:32.521Z",
   "events": [
     {
       "id": "msuzw5uoebry1",
@@ -3088,6 +3088,17 @@
       "rec": null,
       "rem": "15",
       "notes": "Telehealth",
+      "color": "#9BE8C8"
+    },
+    {
+      "id": "mxqsca4gphfay",
+      "title": "Dentist",
+      "date": "2026-12-30",
+      "time": "13:00",
+      "dur": 60,
+      "rec": null,
+      "rem": "15",
+      "notes": "",
       "color": "#9BE8C8"
     }
   ],
