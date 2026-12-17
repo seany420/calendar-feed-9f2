@@ -1,6 +1,6 @@
 {
   "app": "SPECTER",
-  "updated": "2026-12-17T00:47:27.157Z",
+  "updated": "2026-12-17T00:48:20.172Z",
   "events": [
     {
       "id": "msuzw5uoebry1",
@@ -3110,6 +3110,17 @@
       "rec": null,
       "rem": "15",
       "notes": ""
+    },
+    {
+      "id": "mxquc16tdq4ve",
+      "title": "Psychiatry",
+      "date": "2026-12-22",
+      "time": "17:30",
+      "dur": 60,
+      "rec": null,
+      "rem": "15",
+      "notes": "",
+      "color": "#7CCF3A"
     }
   ],
   "todos": [
